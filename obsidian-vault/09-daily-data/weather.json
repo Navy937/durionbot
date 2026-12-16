@@ -3,72 +3,61 @@
   "lat": 8.495,
   "lon": 99.652,
   "source": "Open-Meteo",
-  "updated_at": "2026-12-16T08:11:56.193064+00:00",
+  "updated_at": "2026-12-16T20:29:36.014601+00:00",
   "forecast": [
-    {
-      "date": "2026-12-16",
-      "date_label": "16/12 (พ.)",
-      "temp_min": 23,
-      "temp_max": 31,
-      "humidity": 95,
-      "rain_mm": 0.0,
-      "rain_chance": 100,
-      "wind_kmh": 11,
-      "condition": "เมฆเป็นส่วนมาก"
-    },
     {
       "date": "2026-12-17",
       "date_label": "17/12 (พฤ.)",
       "temp_min": 23,
       "temp_max": 31,
-      "humidity": 95,
-      "rain_mm": 0.7,
-      "rain_chance": 98,
-      "wind_kmh": 8,
-      "condition": "ฝนปรอย"
+      "humidity": 94,
+      "rain_mm": 0.0,
+      "rain_chance": 84,
+      "wind_kmh": 10,
+      "condition": "เมฆเป็นส่วนมาก"
     },
     {
       "date": "2026-12-18",
       "date_label": "18/12 (ศ.)",
-      "temp_min": 23,
+      "temp_min": 22,
       "temp_max": 31,
       "humidity": 95,
-      "rain_mm": 1.8,
-      "rain_chance": 92,
-      "wind_kmh": 10,
+      "rain_mm": 0.8,
+      "rain_chance": 100,
+      "wind_kmh": 12,
       "condition": "ฝนปรอย"
     },
     {
       "date": "2026-12-19",
       "date_label": "19/12 (ส.)",
-      "temp_min": 22,
+      "temp_min": 23,
       "temp_max": 31,
-      "humidity": 97,
-      "rain_mm": 1.2,
-      "rain_chance": 55,
-      "wind_kmh": 10,
-      "condition": "ฝนปรอย"
+      "humidity": 95,
+      "rain_mm": 0.0,
+      "rain_chance": 68,
+      "wind_kmh": 9,
+      "condition": "หมอก"
     },
     {
       "date": "2026-12-20",
       "date_label": "20/12 (อา.)",
       "temp_min": 23,
-      "temp_max": 31,
-      "humidity": 96,
-      "rain_mm": 0.0,
-      "rain_chance": 47,
+      "temp_max": 32,
+      "humidity": 95,
+      "rain_mm": 0.2,
+      "rain_chance": 55,
       "wind_kmh": 9,
-      "condition": "เมฆเป็นส่วนมาก"
+      "condition": "ฝนปรอย"
     },
     {
       "date": "2026-12-21",
       "date_label": "21/12 (จ.)",
       "temp_min": 23,
-      "temp_max": 30,
+      "temp_max": 31,
       "humidity": 96,
-      "rain_mm": 1.2,
-      "rain_chance": 97,
-      "wind_kmh": 8,
+      "rain_mm": 1.8,
+      "rain_chance": 96,
+      "wind_kmh": 7,
       "condition": "ฝนปรอย"
     },
     {
@@ -76,10 +65,21 @@
       "date_label": "22/12 (อ.)",
       "temp_min": 23,
       "temp_max": 30,
-      "humidity": 97,
-      "rain_mm": 2.4,
+      "humidity": 95,
+      "rain_mm": 1.2,
       "rain_chance": 100,
-      "wind_kmh": 9,
+      "wind_kmh": 12,
+      "condition": "ฝนปรอย"
+    },
+    {
+      "date": "2026-12-23",
+      "date_label": "23/12 (พ.)",
+      "temp_min": 22,
+      "temp_max": 31,
+      "humidity": 96,
+      "rain_mm": 0.6,
+      "rain_chance": 77,
+      "wind_kmh": 13,
       "condition": "ฝนปรอย"
     }
   ]
