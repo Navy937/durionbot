@@ -3,17 +3,17 @@
   "lat": 8.495,
   "lon": 99.652,
   "source": "Open-Meteo",
-  "updated_at": "2026-12-18T11:41:38.832007+00:00",
+  "updated_at": "2026-12-18T16:59:20.787964+00:00",
   "forecast": [
     {
       "date": "2026-12-18",
       "date_label": "18/12 (ศ.)",
       "temp_min": 23,
       "temp_max": 32,
-      "humidity": 94,
+      "humidity": 93,
       "rain_mm": 0.1,
-      "rain_chance": 98,
-      "wind_kmh": 10,
+      "rain_chance": 96,
+      "wind_kmh": 9,
       "condition": "ฝนปรอย"
     },
     {
@@ -22,10 +22,10 @@
       "temp_min": 23,
       "temp_max": 31,
       "humidity": 94,
-      "rain_mm": 0.2,
-      "rain_chance": 59,
-      "wind_kmh": 12,
-      "condition": "ฝนปรอย"
+      "rain_mm": 0.0,
+      "rain_chance": 43,
+      "wind_kmh": 13,
+      "condition": "เมฆเป็นส่วนมาก"
     },
     {
       "date": "2026-12-20",
@@ -33,9 +33,9 @@
       "temp_min": 23,
       "temp_max": 31,
       "humidity": 94,
-      "rain_mm": 1.4,
-      "rain_chance": 89,
-      "wind_kmh": 6,
+      "rain_mm": 1.3,
+      "rain_chance": 84,
+      "wind_kmh": 7,
       "condition": "ฝนปรอย"
     },
     {
@@ -43,10 +43,10 @@
       "date_label": "21/12 (จ.)",
       "temp_min": 23,
       "temp_max": 30,
-      "humidity": 96,
-      "rain_mm": 2.7,
-      "rain_chance": 100,
-      "wind_kmh": 7,
+      "humidity": 95,
+      "rain_mm": 1.3,
+      "rain_chance": 99,
+      "wind_kmh": 8,
       "condition": "ฝนปรอย"
     },
     {
@@ -56,8 +56,8 @@
       "temp_max": 30,
       "humidity": 96,
       "rain_mm": 0.9,
-      "rain_chance": 100,
-      "wind_kmh": 10,
+      "rain_chance": 99,
+      "wind_kmh": 14,
       "condition": "ฝนปรอย"
     },
     {
@@ -65,10 +65,10 @@
       "date_label": "23/12 (พ.)",
       "temp_min": 22,
       "temp_max": 30,
-      "humidity": 95,
+      "humidity": 98,
       "rain_mm": 0.0,
       "rain_chance": 71,
-      "wind_kmh": 15,
+      "wind_kmh": 14,
       "condition": "เมฆเป็นส่วนมาก"
     },
     {
@@ -76,7 +76,7 @@
       "date_label": "24/12 (พฤ.)",
       "temp_min": 22,
       "temp_max": 30,
-      "humidity": 98,
+      "humidity": 94,
       "rain_mm": 0.0,
       "rain_chance": 58,
       "wind_kmh": 13,
