@@ -3,7 +3,7 @@
   "lat": 8.495,
   "lon": 99.652,
   "source": "Open-Meteo",
-  "updated_at": "2026-12-18T21:22:16.209371+00:00",
+  "updated_at": "2026-12-19T02:52:38.374983+00:00",
   "forecast": [
     {
       "date": "2026-12-19",
@@ -11,8 +11,8 @@
       "temp_min": 23,
       "temp_max": 31,
       "humidity": 95,
-      "rain_mm": 0.4,
-      "rain_chance": 43,
+      "rain_mm": 0.1,
+      "rain_chance": 85,
       "wind_kmh": 10,
       "condition": "ฝนปรอย"
     },
@@ -20,20 +20,20 @@
       "date": "2026-12-20",
       "date_label": "20/12 (อา.)",
       "temp_min": 23,
-      "temp_max": 30,
-      "humidity": 96,
-      "rain_mm": 4.4,
-      "rain_chance": 84,
-      "wind_kmh": 6,
-      "condition": "ฝนชุก"
+      "temp_max": 31,
+      "humidity": 94,
+      "rain_mm": 2.1,
+      "rain_chance": 96,
+      "wind_kmh": 7,
+      "condition": "ฝนปรอย"
     },
     {
       "date": "2026-12-21",
       "date_label": "21/12 (จ.)",
       "temp_min": 23,
       "temp_max": 30,
-      "humidity": 96,
-      "rain_mm": 2.1,
+      "humidity": 95,
+      "rain_mm": 1.2,
       "rain_chance": 99,
       "wind_kmh": 12,
       "condition": "ฝนปรอย"
@@ -42,10 +42,10 @@
       "date": "2026-12-22",
       "date_label": "22/12 (อ.)",
       "temp_min": 23,
-      "temp_max": 30,
+      "temp_max": 29,
       "humidity": 95,
-      "rain_mm": 0.9,
-      "rain_chance": 99,
+      "rain_mm": 1.6,
+      "rain_chance": 100,
       "wind_kmh": 14,
       "condition": "ฝนปรอย"
     },
@@ -53,22 +53,22 @@
       "date": "2026-12-23",
       "date_label": "23/12 (พ.)",
       "temp_min": 22,
-      "temp_max": 30,
-      "humidity": 98,
+      "temp_max": 31,
+      "humidity": 96,
       "rain_mm": 0.0,
-      "rain_chance": 71,
-      "wind_kmh": 15,
+      "rain_chance": 72,
+      "wind_kmh": 16,
       "condition": "เมฆเป็นส่วนมาก"
     },
     {
       "date": "2026-12-24",
       "date_label": "24/12 (พฤ.)",
-      "temp_min": 22,
+      "temp_min": 23,
       "temp_max": 30,
-      "humidity": 96,
-      "rain_mm": 3.0,
-      "rain_chance": 58,
-      "wind_kmh": 13,
+      "humidity": 94,
+      "rain_mm": 1.5,
+      "rain_chance": 77,
+      "wind_kmh": 12,
       "condition": "ฝนปรอย"
     },
     {
@@ -78,7 +78,7 @@
       "temp_max": 30,
       "humidity": 98,
       "rain_mm": 1.2,
-      "rain_chance": 94,
+      "rain_chance": 100,
       "wind_kmh": 10,
       "condition": "ฝนปรอย"
     }
