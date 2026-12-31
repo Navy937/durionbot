@@ -3,28 +3,17 @@
   "lat": 8.495,
   "lon": 99.652,
   "source": "Open-Meteo",
-  "updated_at": "2026-12-31T13:35:02.842956+00:00",
+  "updated_at": "2026-12-31T22:54:07.376846+00:00",
   "forecast": [
-    {
-      "date": "2026-12-31",
-      "date_label": "31/12 (พฤ.)",
-      "temp_min": 22,
-      "temp_max": 31,
-      "humidity": 96,
-      "rain_mm": 0.7,
-      "rain_chance": 91,
-      "wind_kmh": 13,
-      "condition": "ฝนปรอย"
-    },
     {
       "date": "2027-01-01",
       "date_label": "1/1 (ศ.)",
-      "temp_min": 23,
+      "temp_min": 22,
       "temp_max": 31,
-      "humidity": 96,
-      "rain_mm": 1.2,
-      "rain_chance": 99,
-      "wind_kmh": 9,
+      "humidity": 94,
+      "rain_mm": 0.1,
+      "rain_chance": 100,
+      "wind_kmh": 10,
       "condition": "ฝนปรอย"
     },
     {
@@ -32,16 +21,16 @@
       "date_label": "2/1 (ส.)",
       "temp_min": 22,
       "temp_max": 29,
-      "humidity": 96,
-      "rain_mm": 2.2,
-      "rain_chance": 100,
+      "humidity": 95,
+      "rain_mm": 1.9,
+      "rain_chance": 99,
       "wind_kmh": 13,
       "condition": "ฝนปรอย"
     },
     {
       "date": "2027-01-03",
       "date_label": "3/1 (อา.)",
-      "temp_min": 23,
+      "temp_min": 22,
       "temp_max": 29,
       "humidity": 96,
       "rain_mm": 3.0,
@@ -53,11 +42,11 @@
       "date": "2027-01-04",
       "date_label": "4/1 (จ.)",
       "temp_min": 22,
-      "temp_max": 30,
-      "humidity": 96,
+      "temp_max": 31,
+      "humidity": 97,
       "rain_mm": 0.6,
-      "rain_chance": 99,
-      "wind_kmh": 10,
+      "rain_chance": 100,
+      "wind_kmh": 12,
       "condition": "ฝนปรอย"
     },
     {
@@ -66,9 +55,9 @@
       "temp_min": 22,
       "temp_max": 30,
       "humidity": 98,
-      "rain_mm": 0.6,
+      "rain_mm": 1.2,
       "rain_chance": 98,
-      "wind_kmh": 11,
+      "wind_kmh": 10,
       "condition": "ฝนปรอย"
     },
     {
@@ -76,11 +65,22 @@
       "date_label": "6/1 (พ.)",
       "temp_min": 22,
       "temp_max": 30,
-      "humidity": 96,
+      "humidity": 98,
       "rain_mm": 0.0,
       "rain_chance": 90,
-      "wind_kmh": 14,
-      "condition": "มีเมฆบางส่วน"
+      "wind_kmh": 15,
+      "condition": "เมฆเป็นส่วนมาก"
+    },
+    {
+      "date": "2027-01-07",
+      "date_label": "7/1 (พฤ.)",
+      "temp_min": 22,
+      "temp_max": 29,
+      "humidity": 96,
+      "rain_mm": 4.0,
+      "rain_chance": 100,
+      "wind_kmh": 9,
+      "condition": "ฝนปรอย"
     }
   ]
 }
